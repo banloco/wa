@@ -1,0 +1,42 @@
+# API Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# IA et Machine Learning
+transformers
+torch
+openai-whisper
+sentencepiece
+accelerate
+
+# Anthropic Claude API
+anthropic
+
+# Base de données
+sqlalchemy
+alembic
+
+# Tâches asynchrones
+celery
+redis
+
+# Notifications Push
+firebase-admin
+
+# Utilitaires
+python-dotenv
+pydantic
+pydantic-settings
+
+# Audio processing
+pydub
+soundfile
+
+# Logging et monitoring
+loguru
+
+# Tests
+pytest
+pytest-asyncio
+httpx

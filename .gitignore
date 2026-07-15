@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Configuration sensible
+.env
+config/firebase_config.json
+
+# Base de données
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Fichiers temporaires
+temp/
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
